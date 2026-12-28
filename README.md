@@ -2,6 +2,15 @@
 
 ### Electronics & Communication Engineering | Embedded Systems | Systems Programming | Robotics
 
+## Workbench
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/workbench-poster-v4.webp">
+    <img src="https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/workbench-v4.webp" alt="Anime Rathish tests a sensor and microcontroller. An electric arc and cartoon burst leave him soot-covered, the workbench resets and the test repeats.">
+  </picture>
+</p>
+
 Hi! I'm Rathish, an Electronics and Communication Engineering student at **Chennai Institute of Technology**.
 
 I'm interested in understanding how things work beneath the surface, especially when hardware and software come together. My interests revolve around embedded systems, Linux, low-level programming, real-time systems, robotics and autonomous technologies.
@@ -11,18 +20,9 @@ I enjoy working on projects that involve more than just writing code — underst
 I'm always curious to explore new technologies, experiment with different approaches and learn by building.
 
 
-## Workbench
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/bench-poster.webp">
-    <img src="https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/bench-loop.gif" width="425" alt="Anime Rathish tests a sensor and microcontroller. A cartoon electric shock makes the components pop and leaves his face soot-covered. The scene resets and repeats.">
-  </picture>
-</p>
-
 ## Skill tree
 
-[![Six skill branches with logos and pictograms for programming, Linux and toolchains, hardware and RTOS, edge AI and robotics, interfaces and EDA, and design and communication](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/skill-tree.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+[![One glowing tree with 69 individual labeled skill branches, with authentic logos where available](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/skill-tree-individual-v4.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
 
 <details>
 <summary><strong>Programming</strong></summary>
@@ -135,18 +135,18 @@ I'm always curious to explore new technologies, experiment with different approa
 
 [**Open the interactive garage**](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage) · [All public repositories](https://github.com/Rathish-RK-123?tab=repositories)
 
-| Project bay | What I built or worked on |
-| --- | --- |
-| [ARISE V2](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/arise-v2) | Adaptive Runtime for Inference Service Continuity at the Edge · [Source](https://github.com/Rathish-RK-123/ARISE-V2) |
-| [IRQ-Fence](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/irq-fence) | Interrupt-storm containment for QNX · [Source](https://github.com/Rathish-RK-123/IRQ-Fence) |
-| [Hopter PPE](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/hopter-ppe) | Panic-Point Enumeration for Hopter · [Source](https://github.com/Rathish-RK-123/PPE) |
-| [AZHAI](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/azhai) | Adaptive Zonal Hydro Acoustic Intelligence · [Source](https://github.com/Rathish-RK-123/AZHAI) |
-| [TRITON](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/triton) | Modular Autonomous Underwater Vehicle |
-| [RANE VISTA](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/rane-vista) | Intelligent Assembly Guidance & Inspection |
-| [DosaDrive](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/analog-devices) | Analog Devices embedded systems & SCARA robotics · [Source](https://github.com/Rathish-RK-123/ANALOG-DEVICES) |
-| [AquaMitra 2.0](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/aquamitra) | Equitable water allocation |
-| [Conserve Solutions](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/conserve) | Electrical design & instrumentation |
-| [Credit Appraisal](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/hack-a-thon) | AI-powered MSME credit appraisal prototype · [Source](https://github.com/Rathish-RK-123/HACK-A-THON) |
+| Project bay | What I built or worked on | Major technologies |
+| --- | --- | --- |
+| [ARISE V2](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/arise-v2) | Adaptive Runtime for Inference Service Continuity at the Edge · [Source](https://github.com/Rathish-RK-123/ARISE-V2) | C++20 · Linux · cgroups v2 · CMake · Telemetry · ONNX Runtime |
+| [IRQ-Fence](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/irq-fence) | Interrupt-storm containment for QNX · [Source](https://github.com/Rathish-RK-123/IRQ-Fence) | C11 · QNX 8.0.0 · Raspberry Pi 4B · PL011 UART · Token bucket · IRQ masking |
+| [Hopter PPE](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/hopter-ppe) | Panic-Point Enumeration for Hopter · [Source](https://github.com/Rathish-RK-123/PPE) | Rust + Hopter · Python · QEMU · GDB · ELF + SWD · STM32 NUCLEO-F446RE |
+| [AZHAI](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/azhai) | Adaptive Zonal Hydro Acoustic Intelligence · [Source](https://github.com/Rathish-RK-123/AZHAI) | Renesas RA6E2 · Arm Cortex-M33 · Renesas FSP · DDS · Timer-paced DAC · Piezoelectric transducer |
+| [TRITON](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/triton) | Modular Autonomous Underwater Vehicle | Jetson Orin Nano 4 GB · ArduSub + Pixhawk · STM32 · IMU · DVL · pressure · Eight thrusters · Sonar · camera · probes |
+| [RANE VISTA](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/rane-vista) | Intelligent Assembly Guidance & Inspection | Intel RealSense RGB-D · YOLO · OpenCV · PySide6 · FastAPI · PostgreSQL |
+| [DosaDrive](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/analog-devices) | Analog Devices embedded systems & SCARA robotics · [Source](https://github.com/Rathish-RK-123/ANALOG-DEVICES) | MAX32690 · C · Maxim MSDK · CodeFusion Studio · Stepper motors · Limit switches + flash |
+| [AquaMitra 2.0](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/aquamitra) | Equitable water allocation | ESP32 · Firebase · RFID + keypad · Flow sensor · Solenoid valve · OLED |
+| [Conserve Solutions](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/conserve) | Electrical design & instrumentation | AutoCAD · MicroStation · DIALux · P&ID drawings · Cable schedules |
+| [Credit Appraisal](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage/hack-a-thon) | AI-powered MSME credit appraisal prototype · [Source](https://github.com/Rathish-RK-123/HACK-A-THON) | Python · Flask · SQLAlchemy · SQLite · EasyOCR · Llama 3 + OpenRouter |
 
 ## Education & recent experience
 
