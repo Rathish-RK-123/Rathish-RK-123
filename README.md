@@ -22,7 +22,7 @@ I'm always curious to explore new technologies, experiment with different approa
 
 ## Skill tree
 
-[![Anime world tree with 69 circular skill badges and individual branches](https://raw.githubusercontent.com/Rathish-RK-123/Rathish-RK-123/main/world-skill-tree-v5.svg)](https://rathish-rk-123.github.io/Rathish-RK-123/#skills)
+[![Luminous anime world tree with a separate glowing branch for each of 69 skills](https://raw.githubusercontent.com/Rathish-RK-123/Rathish-RK-123/main/world-skill-tree-v6.svg)](https://rathish-rk-123.github.io/Rathish-RK-123/#skills)
 
 <details>
 <summary><strong>Programming</strong></summary>

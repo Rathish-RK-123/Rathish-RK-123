@@ -1,6 +1,6 @@
 # Asset credits
 
-The widescreen workbench animation is a silent 24 fps adaptation of the user-provided animation.mp4. One complete test, burst and reset sequence is retained, with a short end-to-start transition. The animated WebP is 960 × 540 and repeats continuously. The anime world tree and garage backdrop are original generated artwork. The individual skill tree uses credited technology marks and neutral leaf symbols where no verified mark is available. The portrait photographs and source MP4 are outside this repository.
+The widescreen workbench animation is a silent 24 fps adaptation of the user-provided animation.mp4. One complete test, burst and reset sequence is retained, with a short end-to-start transition. The animated WebP is 960 × 540 and repeats continuously. The anime world tree and garage backdrop are original generated artwork. The luminous anime world tree features original generated background artwork inspired by the supplied reference, 69 individually labeled golden branches and credited technology marks. Neutral illustrative symbols represent skills without a verified brand mark. The portrait photographs and source MP4 are outside this repository.
 
 - Technology marks from [Devicon](https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6), MIT license below. Linux uses the Tux mark.
 - [FreeRTOS logo](https://commons.wikimedia.org/wiki/File:Logo_freeRTOS.png), sourced from the FreeRTOS site through Wikimedia Commons.
