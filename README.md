@@ -2,15 +2,6 @@
 
 ### Electronics & Communication Engineering | Embedded Systems | Systems Programming | Robotics
 
-## Workbench
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Rathish-RK-123/Rathish-RK-123/main/workbench-poster-v4.webp">
-    <img src="https://raw.githubusercontent.com/Rathish-RK-123/Rathish-RK-123/main/workbench-v4.webp" alt="Anime Rathish tests a sensor and microcontroller. An electric arc and cartoon burst leave him soot-covered, the workbench resets and the test repeats.">
-  </picture>
-</p>
-
 Hi! I'm Rathish, an Electronics and Communication Engineering student at **Chennai Institute of Technology**.
 
 I'm interested in understanding how things work beneath the surface, especially when hardware and software come together. My interests revolve around embedded systems, Linux, low-level programming, real-time systems, robotics and autonomous technologies.

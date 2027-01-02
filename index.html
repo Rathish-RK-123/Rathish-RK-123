@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Rathish Kumar R.'s engineering portfolio. Embedded Linux, QNX, robotics, edge AI, and the projects behind them.">
   <meta name="theme-color" content="#0a1016">
-  <title>Rathish Kumar R. | Workbench &amp; Project Garage</title>
+  <title>Rathish Kumar R. | Skills &amp; Project Garage</title>
   <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTFmNGRmIiBzdHJva2Utd2lkdGg9IjEuNTUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMiIvPjxyZWN0IHg9IjkiIHk9IjkiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIuNSIvPjxwYXRoIGQ9Ik05IDJ2NG02LTR2NE05IDE4djRtNi00djRNMiA5aDRtLTQgNmg0bTEyLTZoNG0tNCA2aDQiLz48L2c+PC9zdmc+" type="image/svg+xml">
   <style>
 :root {
@@ -46,20 +46,12 @@ nav a:hover, .external:hover { color: var(--mint); }
 .external span { color: var(--mint); padding-left: .1rem; }
 
 .hero { padding: clamp(2.1rem, 5.5vw, 4.9rem) 0 clamp(3.1rem, 7vw, 5rem); }
-.hero-copy { width: 100%; margin: 0 auto 1.15rem; }
+.hero-copy { width: 100%; margin: 0 auto; }
 .hero h1 { font-size: clamp(2.55rem, 7.5vw, 5.9rem); line-height: .98; letter-spacing: -.077em; margin: 0 0 .55rem; font-weight: 850; }
 .intro { color: #c8d7d6; font-size: clamp(.94rem, 1.6vw, 1.12rem); margin: 0; }
 .primary { display: inline-flex; margin-top: .85rem; gap: 1.15rem; padding: .52rem .78rem; align-items: center; color: #062018; background: var(--mint); text-decoration: none; font-weight: 760; font-size: .78rem; border-radius: .35rem; }
 .primary:hover { background: #b3ffea; }
 .primary span { font-size: 1.05rem; }
-.bench { width: 100%; margin: 0 auto; border: 1px solid #376156; padding: .45rem; border-radius: .75rem; background: #132628; box-shadow: 0 1.1rem 4rem #030b0b99; }
-.bench-visual { aspect-ratio: 16/9; border-radius: .38rem; overflow: hidden; background-color: #15242e; }
-.bench img { width: 100%; height: 100%; object-fit: contain; }
-.bench figcaption { display: flex; align-items: center; justify-content: space-between; padding: .44rem .24rem .04rem .46rem; color: #c8dfd8; font: 600 .7rem/1.2 var(--mono); }
-.bench-caption { display: flex; gap: .53rem; align-items: center; }
-.bench button { border: 1px solid #476961; border-radius: .25rem; padding: .42rem .57rem; background: #0f1d1e; color: var(--text); font-size: .7rem; }
-.bench button:hover { border-color: var(--mint); }
-.bench button span:first-child { color: var(--mint); }
 
 .section { border-top: 1px solid var(--line); padding: clamp(2.35rem, 5vw, 4.75rem) 0; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; margin-bottom: 1.75rem; }
@@ -166,27 +158,18 @@ nav a:hover, .external:hover { color: var(--mint); }
     <div class="shell topbar-inner">
       <a href="#top" class="brand" aria-label="Rathish Kumar R. home">RK<span>.</span></a>
       <nav aria-label="Main navigation">
-        <a href="#workbench">Workbench</a><a href="#skills">Skills</a><a href="#garage">Projects</a>
+        <a href="#skills">Skills</a><a href="#garage">Projects</a>
       </nav>
       <a class="external" href="https://github.com/Rathish-RK-123">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <main class="shell" id="main">
-    <section class="hero" id="workbench" aria-labelledby="profile-name">
+    <section class="hero" id="about" aria-labelledby="profile-name">
       <div class="hero-copy">
         <h1 id="profile-name">Rathish Kumar R<span>.</span></h1>
         <p class="intro">Embedded systems, robotics &amp; edge AI.</p>
         <a class="primary" href="#garage">Open project garage <span aria-hidden="true">↘</span></a>
       </div>
-      <figure class="bench">
-        <div class="bench-visual">
-          <img id="bench-image" width="960" height="540" src="workbench-poster-v4.webp" alt="Anime Rathish tests a sensor and microcontroller at his workbench. An electric arc and cartoon burst leave him soot-covered before the workbench magically resets and testing resumes.">
-        </div>
-        <figcaption>
-          <span class="bench-caption"><span class="signal"></span> Sensor bench</span>
-          <button type="button" id="bench-toggle" aria-label="Play workbench animation" hidden><span aria-hidden="true">▶</span> <span id="bench-toggle-text">Play</span></button>
-        </figcaption>
-      </figure>
     </section>
 
     <section class="section" id="skills" aria-labelledby="skills-title">
@@ -415,24 +398,6 @@ const byId = (id) => document.getElementById(id);
 const iconPath = (name) => illustrations[name];
 const logoPath = (name) => brandMarks[name];
 const number = (value) => String(value).padStart(2, '0');
-
-const bench = byId('bench-image');
-const benchToggle = byId('bench-toggle');
-const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-let playing;
-
-function setAnimation(play) {
-  playing = play;
-  bench.src = play ? 'workbench-v4.webp' : 'workbench-poster-v4.webp';
-  benchToggle.setAttribute('aria-label', `${play ? 'Pause' : 'Play'} workbench animation`);
-  benchToggle.firstElementChild.textContent = play ? 'Ⅱ' : '▶';
-  byId('bench-toggle-text').textContent = play ? 'Pause' : 'Play';
-}
-
-setAnimation(!motion.matches);
-benchToggle.hidden = false;
-benchToggle.addEventListener('click', () => setAnimation(!playing));
-motion.addEventListener('change', (event) => setAnimation(!event.matches));
 
 function appendLogo(element, mark) {
   const source = logoPath(mark);
